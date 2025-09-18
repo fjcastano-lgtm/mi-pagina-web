@@ -1,0 +1,84 @@
+/* Estilos personalizados */
+body {
+  /*background: linear-gradient(135deg, #f8f9fa, #e3e6f3, #c9e4de, #f7cac9);*/
+  transition: background 0.5s;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+  color: #bfc8d1;
+  font-weight: bold;
+}
+
+/* Card personalizada */
+.custom-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Botón Seleccionar */
+#btn-seleccionar {
+  background-color: #28a745;
+  border: none;
+}
+
+#btn-seleccionar:hover {
+  background-color: #218838;
+}
+
+/* Botón Retirar */
+#btn-retirar {
+  background-color: #dc3545;
+  border: none;
+}
+
+#btn-retirar:hover {
+  background-color: #c82333;
+}
+
+
+body.gradient-1 {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+}
+body.gradient-2 {
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+}
+body.gradient-3 {
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+}
+body.gradient-4 {
+  background: linear-gradient(135deg, #fdcbf1, #e6dee9);
+}
+
+.galeria-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.card:hover { transform: scale(1.05); transition: transform 0.3s; }
+.badge-seleccionado { position: absolute; top: 10px; right: 10px; display: none; }
+.card-wrapper { position: relative; }
+.modal-header { background-color: #0d6efd; color: white; }
+/* Forzar que las imágenes tengan el mismo tamaño */
+.card-img-top {
+  width: 100%;
+  height: 220px;      /* todas iguales de alto */
+  object-fit: cover;  /* recorte sin deformar */
+  object-position: center;
+}
+
+#carrito-menu {
+    display: none;        /* Oculto por defecto */
+    position: fixed;      /* Fijo para que siempre se vea */
+    top: 60px;            /* Ajusta según tu header */
+    right: 30px;          /* Separado del borde derecho */
+    min-width: 250px;     /* Ancho mínimo */
+    z-index: 1050;        /* Siempre encima de otros elementos */
+}
+
